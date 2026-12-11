@@ -15,24 +15,9 @@
 
 <h2>🌸 关于我</h2>
 
-<table>
-  <tr>
-    <td width="240" align="center">
-      <img src="https://raw.githubusercontent.com/378406712/KuroCat-Workshop/main/assets/special/naimi.png" alt="KuroCat 奶油猫" width="220" /><br/>
-      <sub>桌宠搭子 · KuroCat「奶油」</sub>
-    </td>
-    <td>
-      <ul>
-        <li>🔭 正在做：<b>KuroCat 桌宠皮肤 / 键盘套装</b>（署名 <b>一路向北</b>）与前端工程化练习</li>
-        <li>🌱 在学：React 生态、TypeScript —— 顺手写了份《写给 Vue3 开发者的 React 上手 demo》</li>
-        <li>👯 欢迎交流：Vue3 / 组件库 / 博客系统 / 桌宠皮肤创作</li>
-        <li>🛠 主战场：Vue 全家桶 + Node.js，写过博客前端、后端、相册管理和微信小程序</li>
-        <li>⚡ 彩蛋：逢年过节会给重要的人写页面 —— 跨年、情人节、七夕、樱花雨</li>
-        <li>💬 签名档：<i>飘落后才发现 这幸福的碎片我怎么捡</i></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/378406712/378406712/master/assets/about-card.svg" alt="关于我 · 一路向北 · KuroCat 桌宠皮肤 / 键盘套装 · Vue 全家桶 + Node.js · 签名档：飘落后才发现 这幸福的碎片我怎么捡" width="100%" />
+</p>
 
 <h2>🧰 技术栈</h2>
 
