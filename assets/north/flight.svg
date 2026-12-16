@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 54" width="1024" height="54">
+<title>一颗星掠过四叶草</title>
+<defs>
+  <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" x2="1024" y1="0" y2="0">
+    <stop stop-color="#849bc7" stop-opacity="0"/><stop offset=".37" stop-color="#849bc7"/><stop offset=".5" stop-color="#d6ac6d"/><stop offset=".63" stop-color="#849bc7"/><stop offset="1" stop-color="#849bc7" stop-opacity="0"/>
+  </linearGradient>
+  <path id="leaf" d="M0 -2C-23 -16 -6 -29 0 -20C6 -29 23 -16 0 -2ZM0 -2V-13"/>
+  <path id="flare" fill="#c9a366" d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8"/>
+</defs>
+<style>
+@keyframes fly{from{stroke-dashoffset:530}to{stroke-dashoffset:-510}}
+@media(prefers-reduced-motion:no-preference){.light{animation:fly 9s linear infinite}}
+</style>
+<g fill="none" stroke="url(#line)">
+ <path d="M0 27H470M554 27H1024"/>
+ <path class="light" d="M0 27H470M554 27H1024" stroke-width="3" stroke-dasharray="55 985"/>
+</g>
+<g transform="translate(512 26) rotate(-15) scale(.8)" stroke="#bc965c" fill="#accdfa" fill-opacity=".25" stroke-width="1.8">
+ <use href="#leaf"/><use href="#leaf" transform="rotate(90)"/><use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(270)"/><path d="M1 4Q9 16 22 26" fill="none"/>
+</g>
+<use href="#flare" x="470" y="27"/><use href="#flare" x="554" y="27"/>
+</svg>
